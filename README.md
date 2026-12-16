@@ -1,78 +1,93 @@
+<!-- ================= HEADER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50%:302b63,100%:24243e&height=260&section=header&text=Karthikeyan%20S&fontSize=62&fontColor=00f5ff&stroke=ff00c8&strokeWidth=2&animation=twinkling&fontAlignY=40&desc=%E2%9C%A6%20Full%20Stack%20Developer%20%E2%9C%A6&descSize=22&descColor=ffffff&descAlignY=62" width="100%" alt="header" />
+</p>
 
-<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=900&color=00F5FF&center=true&vCenter=true&random=false&width=700&lines=%F0%9F%91%8B+Hi%2C+I'm+Karthikeyan+S;Turning+ideas+into+smooth+digital+experiences;MERN+%E2%80%A2+Python+%E2%80%A2+Flutter;Always+learning.+Always+building.+%F0%9F%9A%80" alt="typing" />
+</p>
 
-# Karthikeyan S
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=ff00c8&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=FOLLOWERS&style=for-the-badge&color=00f5ff&labelColor=0f0c29" />
+  <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=STARS&style=for-the-badge&color=ff00c8&labelColor=0f0c29" />
+</p>
 
-**Backend Developer · Cloud & Infrastructure Enthusiast**
+<!-- ================= ABOUT ================= -->
+<h2 align="center">⚡ About Me ⚡</h2>
 
-Building reliable applications and exploring scalable systems.
+<p align="center">
+  I'm a <b>full-stack developer</b> who loves turning ideas into <b>smooth, functional and visually engaging</b> digital experiences.<br/>
+  From sleek UIs to scalable APIs, I build products that feel <b>fast, intuitive and enjoyable</b>.
+</p>
 
-[GitHub](https://github.com/skarthikeyan2679) · Open to Collaboration
+<p align="center">
+  <img src="https://img.shields.io/badge/🌏_INDIA-0f0c29?style=for-the-badge&labelColor=0f0c29&color=302b63" />
+  <img src="https://img.shields.io/badge/📧_YOUR_EMAIL@GMAIL.COM-0f0c29?style=for-the-badge&labelColor=0f0c29&color=302b63" />
+  <br/>
+  <img src="https://img.shields.io/badge/🤝_OPEN_TO_COLLAB-WEB_DEVELOPMENT-00f5ff?style=for-the-badge&labelColor=0f0c29" />
+  <img src="https://img.shields.io/badge/🚀_CURRENTLY-BUILDING_COOL_STUFF-ff00c8?style=for-the-badge&labelColor=0f0c29" />
+</p>
 
-</div>
+<!-- ================= SOCIALS ================= -->
+<h2 align="center">🌐 Let's Connect</h2>
 
----
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/YOUR_INSTAGRAM"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/PORTFOLIO-00f5ff?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+</p>
 
-### About
+<!-- ================= TECH STACK ================= -->
+<h2 align="center">🛠️ Tech Arsenal</h2>
 
-- 🎓 B.Tech in Artificial Intelligence & Data Science
-- 💻 Interested in Backend Development and System Design
-- ☁️ Learning AWS, Docker, Linux and DevOps
-- 🌱 Contributing to Open Source
-- 🚀 Learning by building real-world projects
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,flutter,dart&perline=10" />
+</p>
 
----
+<p align="center"><b>Backend & Database</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,flask,mongodb,mysql,firebase&perline=10" />
+</p>
 
-### Tech Stack
+<p align="center"><b>Tools</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,androidstudio,vercel&perline=10" />
+</p>
 
-**Languages**
+<!-- ================= STATS ================= -->
+<h2 align="center">📊 GitHub Stats</h2>
 
-![Python](https://img.shields.io/badge/Python-181818?style=flat-square&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-181818?style=flat-square&logo=javascript)
-![SQL](https://img.shields.io/badge/SQL-181818?style=flat-square&logo=postgresql)
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff00c8&text_color=ffffff&ring_color=00f5ff" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00f5ff&text_color=ffffff" />
+</p>
 
-**Backend & Database**
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0f0c29&ring=00f5ff&fire=ff00c8&currStreakLabel=00f5ff" />
+</p>
 
-![FastAPI](https://img.shields.io/badge/FastAPI-181818?style=flat-square&logo=fastapi)
-![Node.js](https://img.shields.io/badge/Node.js-181818?style=flat-square&logo=nodedotjs)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181818?style=flat-square&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-181818?style=flat-square&logo=mysql)
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0f0c29&color=00f5ff&line=ff00c8&point=ffffff&area=true&hide_border=true" width="100%" />
+</p>
 
-**Cloud & Tools**
+<!-- ================= PROJECTS ================= -->
+<h2 align="center">🚀 Featured Projects</h2>
 
-![Linux](https://img.shields.io/badge/Linux-181818?style=flat-square&logo=linux)
-![Git](https://img.shields.io/badge/Git-181818?style=flat-square&logo=git)
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME/YOUR_REPO_1"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO_1&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff00c8" /></a>
+  <a href="https://github.com/YOUR_USERNAME/YOUR_REPO_2"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO_2&theme=radical&hide_border=true&bg_color=0f0c29&title_color=00f5ff&icon_color=ff00c8" /></a>
+</p>
 
----
+<!-- ================= QUOTE ================= -->
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+</p>
 
-### Featured Projects
-
-| Project | Description | Technologies |
-|---|---|---|
-| TechPulse AI | AI-powered tech news aggregator | Python, FastAPI |
-| CloudDrive | Cloud file storage platform | FastAPI, AWS S3 |
-| AuthX | Email OTP authentication | Node.js, MySQL |
-
----
-
-### GitHub Statistics
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=skarthikeyan2679&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=skarthikeyan2679&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" />
-
-</div>
-
----
-
-### Connect
-
-[GitHub](https://github.com/skarthikeyan2679) · [LinkedIn](YOUR_LINKEDIN_URL)
-
-<div align="center">
-
-*Building. Learning. Improving.*
-
-</div>
+<!-- ================= FOOTER ================= -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50%:302b63,100%:0f0c29&height=120&section=footer&text=Thanks%20for%20visiting%20%E2%9C%A8&fontSize=24&fontColor=00f5ff&animation=fadeIn&fontAlignY=70" width="100%" />
+</p>
